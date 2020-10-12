@@ -11,6 +11,8 @@ Warning: All content on this platform may damage your printer or cause harm. We 
 
 ## Modifications & Hardware Upgrades
 
+[DirectDriveExtruder-DDE-Hardware-Modifications](DirectDriveExtruder-DDE-Hardware-Modifications)
+
 
 ## Software Upgrades
 
