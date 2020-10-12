@@ -16,7 +16,7 @@ Configuration Files
 
 ## Scripts
 
-Gantry Tramming and Printbed Mesh Leveling
+[Gantry Tramming and Printbed Mesh Leveling](Gantry Tramming and Printbed Mesh Leveling)
 
 
 ## Information about Stock Hardware
