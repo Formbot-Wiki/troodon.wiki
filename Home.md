@@ -7,14 +7,31 @@ Warning: All content on this platform may damage your printer or cause harm. We 
 
 ## Setup Information
 
+What to do before your first print
+
+WiFi Connection
+
+Configuration Files
+
+
+## Scripts
+
+Gantry Tramming and Printbed Mesh Leveling
+
+
 ## Information about Stock Hardware
+
 
 ## Modifications & Hardware Upgrades
 
 [DirectDriveExtruder-DDE-Hardware-Modifications](DirectDriveExtruder-DDE-Hardware-Modifications)
 
 
+
 ## Software Upgrades
+
+
+## 3D Design Files / STLs for your printer
 
 
 
