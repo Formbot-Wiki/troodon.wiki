@@ -15,6 +15,13 @@ WiFi Connection
 
 Configuration Files
 
+Links to Documentation
+
+
+
+## FAQ & Common Errors
+[FAQ and Common Errors](FAQ-and-Common-Errors)
+
 
 ## Scripts
 
@@ -24,6 +31,7 @@ Configuration Files
 
 
 ## Information about Stock Hardware
+[Troodon Stock Hardware Description and Replacements](Troodon-Stock-Hardware-Description)
 
 
 ## Modifications & Hardware Upgrades
