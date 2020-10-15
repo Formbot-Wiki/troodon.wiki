@@ -9,13 +9,13 @@ Warning: All content on this platform may damage your printer or cause harm. We 
 
 ## Setup Information
 
-###What to do before your first print
+### What to do before your first print
 
 ### USB and WiFi Connection
 
-###Configuration Files
+### Configuration Files
 
-###Links to Documentation
+### Links to Documentation
 
 * Main discussion and help group on facebook:
 [https://www.facebook.com/groups/216503422189783/?ref=share](https://www.facebook.com/groups/216503422189783/?ref=share)
