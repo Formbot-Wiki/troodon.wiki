@@ -28,14 +28,24 @@ Configuration Files
 
 [DirectDriveExtruder-DDE-Hardware-Modifications](DirectDriveExtruder-DDE-Hardware-Modifications)
 
+[Alternative Hotends for Troodon](Alternative-Hotends-for-Troodon)
+
+- Camera Mounts
+
+- Cooling Fans and Guides
+
+
 
 
 ## Software Upgrades
 
-RFF3 RepRap Firmware 2
+### RFF3 RepRap Firmware 3
+[Troodon Update to RepRap Firmware 3 (RRF3) for Duet2 Wifi & PanelDue Touchscreen Update](RepRap-Firmware-3-(RRF3)-Update-for-Troodon-Duet2-Wifi-Board-&-PanelDue-Update)
 
 
 ## 3D Design Files / STLs for your printer
+
+
 
 
 
