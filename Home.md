@@ -32,6 +32,8 @@ Configuration Files
 
 ## Software Upgrades
 
+RFF3 RepRap Firmware 2
+
 
 ## 3D Design Files / STLs for your printer
 
